@@ -164,11 +164,15 @@
 <a href="https://github.com/Denis-Agustin-Guerra">
   <img src="https://img.shields.io/badge/GitHub-Denis--Agustin--Guerra-0f0c29?style=for-the-badge&logo=github&logoColor=00f5d4" alt="GitHub"/>
 </a>
-<!-- Agregá acá tus contactos reales (email, LinkedIn, WhatsApp, Workana/Upwork), por ejemplo:
-<a href="mailto:TU_EMAIL"><img src="https://img.shields.io/badge/Email-7b2ff7?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/TU_USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://wa.me/TU_NUMERO"><img src="https://img.shields.io/badge/WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
--->
+<a href="mailto:denisagustin.guerra@gmail.com">
+  <img src="https://img.shields.io/badge/Email-7b2ff7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/denis-agustin-guerra/">
+  <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://wa.me/qr/SQ66FONECQ2OD1?s=p">
+  <img src="https://img.shields.io/badge/WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
+</a>
 
 </div>
 
