@@ -9,9 +9,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/Disponible_para_proyectos-00f5d4?style=for-the-badge&logo=statuspage&logoColor=0f0c29&labelColor=0f0c29" alt="Disponible"/>
+<img src="https://img.shields.io/badge/Disponible_para_proyectos-00f5d4?style=for-the-badge" alt="Disponible"/>
 <img src="https://img.shields.io/badge/Mendoza,_Argentina-7b2ff7?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Mendoza, Argentina"/>
-<img src="https://img.shields.io/badge/Trabajo_remoto-f15bb5?style=for-the-badge&logo=zoom&logoColor=white" alt="Remoto"/>
+<img src="https://img.shields.io/badge/Trabajo_remoto-f15bb5?style=for-the-badge" alt="Remoto"/>
 
 </div>
 
@@ -134,8 +134,6 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Denis-Agustin-Guerra&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&icon_color=7b2ff7&include_all_commits=true&count_private=true" alt="Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Denis-Agustin-Guerra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f5d4&langs_count=8" alt="Top lenguajes"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=Denis-Agustin-Guerra&theme=tokyonight&hide_border=true&background=0f0c29&ring=7b2ff7&fire=f15bb5&currStreakLabel=00f5d4" alt="Racha"/>
 
